@@ -1,0 +1,10 @@
+[package]
+name = "crazy"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cgmath = "0.18.0"
+gl = "0.14.0"
+image = "0.25.8"
+sdl2 = "0.38.0"
